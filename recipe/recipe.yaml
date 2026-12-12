@@ -1,18 +1,18 @@
 schema_version: 1
 
 context:
-  version: "0.4.0"
+  version: "0.4.1"
 
 package:
   name: ami-mcp
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/62/17/caaaa0a66a724b6b7f1b333ffd2597b2f2526520c087ff7bd8c9841d36a1/ami_mcp-${{ version }}.tar.gz
-  sha256: 7c7f54ec102d2fd4d1863514e1a22b223b01f2b9d1a2851933b76497f38f4ce4
+  url: https://files.pythonhosted.org/packages/3a/9e/1d19322b546944da848b9748691926476ef0b710bd3013fbf805bdf126da/ami_mcp-${{ version }}.tar.gz
+  sha256: 6726d97155b8a5031902d73044e7243d12c8eb40b9430eff55f7eec61ba661f4
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
